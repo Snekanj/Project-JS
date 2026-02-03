@@ -1,0 +1,21 @@
+<script>
+    var num = parseInt(prompt("Enter a number:"))
+    var sum = 0
+    var product = 1
+    for(var i = 1; i < num; i++)
+{
+    rem = num % 10
+    per = parseInt(num / 10)
+    sum = rem + per
+    product = rem * per
+}
+    if(sum + product == num)
+{
+    document.write(i+" Special Two Digits")
+}
+    else
+{
+    document.write(i+" Not a Special Two Digits")
+}
+
+</script>

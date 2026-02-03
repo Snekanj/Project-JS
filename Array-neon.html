@@ -1,0 +1,28 @@
+<script>
+    let num = parseInt(prompt("Enter size of the array:"));
+    let arr = [];
+
+    // Input array elements
+    for (let i = 0; i < num; i++) {
+        arr[i] = parseInt(prompt("Enter element " + (i + 1)));
+    }
+
+    // Check Neon number for each element
+    for (let i = 0; i < num; i++) {
+        let n = arr[i];
+        let square = n * n;
+        let sum = 0;
+
+        while (square > 0) {
+            let rem = square % 10;
+            sum = sum + rem;
+            square = parseInt(square / 10);
+        }
+
+        if (sum === n) {
+            document.write(n + " is a Neon Number<br>");
+        } else {
+            document.write(n + " is Not a Neon Number<br>");
+        }
+    }
+</script>

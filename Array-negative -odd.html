@@ -1,0 +1,23 @@
+<script>
+    var n = parseInt(prompt("Enter a size of array: "))
+    let arr = []
+    for(var i = 0; i < n; i++)
+{
+    arr[i] = parseInt(prompt("Enter a element: " + (i + 1)))
+
+
+        num = arr[i]
+    if(num < 0 && num % 2 != 0 )
+{
+    document.write(num+" Negative and Odd<br>")
+}
+    else if(num > 0 && num % 2 == 0)
+{
+    document.write(num+" positive and odd<br>")
+}
+    else
+{
+    document.write(num+" odd or zero<br>")
+}
+}
+</script>

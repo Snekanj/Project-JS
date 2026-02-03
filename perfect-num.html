@@ -1,0 +1,19 @@
+<script>
+    var num = parseInt(prompt("Enter a number: "))
+    let sum = 0
+    for(var i = 1; i < num; i++)
+{
+    if(num % i == 0)
+{
+    sum = sum + i
+}
+}
+    if(num == sum)
+{
+    document.write(num+" Perfect Number<br>")
+}
+    else{
+        document.write(num+" Not a Perfect number")
+    }
+    
+</script>

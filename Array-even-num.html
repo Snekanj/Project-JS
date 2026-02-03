@@ -1,0 +1,21 @@
+<script>
+    var num = parseInt(prompt("Enter size of array: "));
+    let arr = [];
+
+    // Input array elements
+    for (var i = 0; i < num; i++) {
+        arr[i] = parseInt(prompt("Enter element " + (i + 1)));
+    }
+
+    // Check even or odd
+    for (var i = 0; i < num; i++) {
+        let n = arr[i];
+
+        if (n % 2 == 0) {
+            document.write(n + " is Even Number<br>");
+        } else {
+            document.write(n + " is Odd Number<br>");
+        }
+    }
+</script>
+

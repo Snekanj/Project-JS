@@ -1,0 +1,22 @@
+<script>
+    var n = parseInt(prompt("Enter a size of the array: "))
+    let arr = []
+    for(var i = 0; i < n; i++)
+{
+    arr[i] = parseInt(prompt("Enter the elements:"+(i+1)))
+
+
+    var sum = 0
+    var num = arr[i]
+    while(num > 0)
+{
+    rem = num % 10
+    sum = sum + rem
+    num = parseInt(num / 10)
+    document.write( sum +" sum of digit <br>" )
+}
+}
+
+
+
+</script>

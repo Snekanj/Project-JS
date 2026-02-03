@@ -1,0 +1,23 @@
+<script>
+    let num = parseInt(prompt("Enter a number:"))
+    let rev = 0
+    let i = num
+    while(num > 0)
+{
+    rem = num % 10
+    rev = rev * 10 + rem
+    num = parseInt(num / 10)
+}
+    if(i == rev)
+{
+    document.write("It's palindrome number")
+
+}
+    else
+{
+    document.write("Not a Palindrome Number")
+}
+
+
+
+</script>

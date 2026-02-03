@@ -1,0 +1,19 @@
+<script>
+    let num = parseInt(prompt("Enter a number"))
+    let sum = 0
+    let i = num
+    while(num > 0){
+        rem = num % 10
+        sum = sum + rem * rem * rem
+        num = parseInt(num / 10)
+
+    }
+        if(i == sum)
+    {
+        document.write(i +" Amstrong number")
+    }
+        else{
+            document.write(i+" Not a Amstrong Number")
+        }
+
+</script>

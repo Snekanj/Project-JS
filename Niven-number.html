@@ -1,0 +1,21 @@
+<script>
+    var num = parseInt(prompt("Enter a number: "))
+    var sum = 0
+    var i =num
+    while(i > 0)
+{
+    rem = i % 10
+    sum = sum + rem
+    i = parseInt(i / 10)
+
+}
+    if(i%sum === 0)
+{
+
+    document.write(i+ " Niven Number")
+}
+    else
+{
+    document.write(i+ " Not niven number")
+}
+</script>
